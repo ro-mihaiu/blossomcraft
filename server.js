@@ -5,6 +5,7 @@ import { dirname, join, extname, basename } from 'node:path';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT) || 3000;
+const host = process.env.HOST || '0.0.0.0';
 const e = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validId = (s) => /^[a-z0-9-]+$/.test(s);
 const json = async (name) => JSON.parse(await readFile(join(root,'data',name+'.json'),'utf8'));
@@ -43,4 +44,4 @@ async function giveaways(){const entries=(await json('giveaways')).filter(g=>val
 export async function render(path){if(path==='/')return home();if(path==='/gallery')return gallery();if(path==='/guides')return guides();if(path==='/pw')return warps();if(path==='/giveaways')return giveaways();let m=path.match(/^\/(guides|pw)\/([a-z0-9-]+)$/);if(m)return m[1]==='guides'?guide(m[2]):warp(m[2]);return null}
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png'};
 export async function handle(req,res){const path=new URL(req.url,'http://localhost').pathname;if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);res.end();return}try{let body;let type='text/html; charset=utf-8';if(path==='/styles.css'||path==='/app.js'||path==='/skin.png'){body=await readFile(join(root,path.slice(1)));type=types[extname(path)]}else if(path.startsWith('/gallery/')){const name=decodeURIComponent(path.slice(9));if(!/^[a-zA-Z0-9][a-zA-Z0-9 _.-]*\.png$/i.test(name))throw new Error('Invalid image');body=await readFile(join(root,'gallery',name));type='image/png'}else{body=await render(path);if(!body)throw new Error('No page')}res.writeHead(200,{'Content-Type':type,'X-Content-Type-Options':'nosniff'});res.end(req.method==='HEAD'?undefined:body)}catch{res.writeHead(404,{'Content-Type':'text/plain; charset=utf-8'});res.end('Not found')}}
-if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])createServer(handle).listen(port,'127.0.0.1',()=>console.log(`Site at http://localhost:${port}`));
+if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])createServer(handle).listen(port,host,()=>console.log(`Site at http://${host}:${port}`));

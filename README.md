@@ -1,20 +1,15 @@
-# Mihaiu's Minecraft Portfolio
-This repository contains the source code for my personal portfolio website. It serves as a professional gallery for my Minecraft builds and projects, primarily created on the BlossomCraft SMP. The site showcases my skills as a builder, architect, and redstone engineer.
+# Mihaitzuuu site
 
-The live website can be viewed at: **[https://ro-mihaiu.xyz/](https://ro-mihaiu.xyz/)**
+Run `npm start` from the repository root, then open http://localhost:3000. No install step is needed. Node.js 18+ is required. Deploy to a Node.js host; GitHub Pages cannot run the server.
 
-## Features
+## Updating content
 
-*   **Build Showcase**: A filterable gallery of my builds, including castles, farms, and redstone systems, with dedicated pages providing details like price, build time, and image lightboxes.
-*   **Player Warps Guide**: A comprehensive page listing all my owned Player Warps on BlossomCraft SMP. It includes descriptions, status, rules, and guides for each warp.
-*   **Interactive UI**: A dynamic and responsive interface with a custom sakura-themed design, featuring animations powered by Framer Motion and a falling petal background effect.
-*   **Data-Driven Content**: Build and warp information is managed through structured TypeScript files in the `/src/data` directory, making content updates simple and consistent.
-*   **Static Export**: The site is built using Next.js's static export feature, ensuring fast load times and seamless deployment on GitHub Pages.
+- Add `.png` images to `gallery/`. They appear automatically. Descriptive file names become captions.
+- Edit `data/warps.json` for warp descriptions, rules, and items. Warp rules, items, and layout reflect information supplied by Mihaitzuuu and marked **Last updated 25 June 2026**. Check current details in game before relying on them. Rental items are grouped by category; `owned: false` is shown red. The item snapshot may change.
+- Add guide objects to `data/guides.json`: `{"id":"example","title":"Example guide","summary":"Short summary","body":["Paragraph one","Paragraph two"]}`. IDs should use lowercase letters, digits, and hyphens.
+- Add giveaway objects to `data/giveaways.json`: `{"id":"example","title":"Example giveaway","sponsor":"Name","endDate":"2027-01-15T18:00:00Z","server":"Cherry","requirements":["Requirement"],"details":"Other details"}`. `server` is one of Cherry, Spirit, Lotus, Tulip. Only entries with a future `endDate` appear. They are sorted by end date, latest ending first.
+- The giveaway Done button saves only in that visitor's browser (localStorage). It does not enter them in a giveaway or report completion to anyone.
+- The book-and-quill text on warp pages is a proposed template. Visitors should message Mihaitzuuu in game and sign their own book; he can provide a signed copy on request.
+- To use a local skin image, add `skin.png` to this folder. The site otherwise uses a third-party render from mc-heads.net and links to NameMC.
 
-## Technology Stack
-
-*   **Framework**: [Next.js](https://nextjs.org/)
-*   **Language**: [TypeScript](https://www.typescriptlang.org/)
-*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-*   **Animation**: [Framer Motion](https://www.framer.com/motion/)
-*   **3D Elements**: [React Three Fiber](https://docs.pmnd.rs/react-three-fiber/getting-started/introduction) / [Drei](https://github.com/pmndrs/drei)
+The Discord archive is never loaded by the site.
