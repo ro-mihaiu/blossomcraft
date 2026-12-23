@@ -1,0 +1,996 @@
+[
+  {
+    "id": "mihu-farm",
+    "name": "Mihu Farm",
+    "kind": "Player warp",
+    "description": "I run Mihu Farm for farming and woodcutting on BlossomCraft.",
+    "command": "/pw mihu-farm",
+    "rules": [
+      "Any tool you took from the Player Warp must be returned. Don't log off with the items, unless you have serious reasons.",
+      "Unneeded goods can be donated on floor 7 at pw mihu-farm: carrots, potatoes, wheat, seeds, etc.",
+      "Discord membership is required to track who is trusted. Members can promote to friends and may get a reward.",
+      "Don't break anything except crops; always replant. An auto-replanting hoe/item helps; Demeters Touch is in basement.",
+      "Suggestions welcome for farms/design in plans-suggestions channel.",
+      "Donations welcome; donor placed on wall of fame.",
+      "At least Guardian rank required for verification to prevent griefing.",
+      "When borrowing an item, put your head in the barrel. Use /hdb search (user).",
+      "Copying builds/property gets reported to BlossomCraft staff. Discord template/rules included. Rules may change at any time; check them."
+    ],
+    "items": [
+      {
+        "name": "Enchanted Decree",
+        "description": "I use this for woodcutting quests",
+        "owned": true
+      },
+      {
+        "name": "Tryals of Olympus",
+        "description": "I use this for any type of quests",
+        "owned": true
+      },
+      {
+        "name": "Mistweave",
+        "description": "I use this for breaking leaves faster",
+        "owned": true
+      },
+      {
+        "name": "Deidara Shovel",
+        "description": "I use this to get clay instead of soul sand or soul soil in Resource World.",
+        "owned": true
+      },
+      {
+        "name": "Void Shovel",
+        "description": "I use this to stock dirt and keep my inventory clear.",
+        "owned": true
+      },
+      {
+        "name": "Whisperwood",
+        "description": "I use this to get the logs I want and chop trees faster.",
+        "owned": true
+      },
+      {
+        "name": "Atlas Axe",
+        "description": "I use this for chopping down trees/mushrooms faster",
+        "owned": true
+      },
+      {
+        "name": "Kodama",
+        "description": "I use this for bonemealing crops/trees faster",
+        "owned": true
+      },
+      {
+        "name": "Mystical Sickle",
+        "description": "I use this for tilling dirt faster",
+        "owned": true
+      },
+      {
+        "name": "Demeters Touch",
+        "description": "I use this for easier replanting. Clear your inventory before using it.",
+        "owned": true
+      },
+      {
+        "name": "Sylvan Staff",
+        "description": "I use this for placing tree saplings faster",
+        "owned": true
+      },
+      {
+        "name": "Silvan Edge",
+        "description": "I use this for breaking light blocks faster",
+        "owned": true
+      },
+      {
+        "name": "Shulkers",
+        "description": "Please take only what you need when donating crops to F7.",
+        "owned": true
+      },
+      {
+        "name": "To be updated",
+        "description": "",
+        "owned": false,
+        "placeholder": true
+      }
+    ],
+    "layout": [
+      {
+        "floor": "F1",
+        "use": "Wheat"
+      },
+      {
+        "floor": "F2",
+        "use": "Beetroot"
+      },
+      {
+        "floor": "F3",
+        "use": "Potato"
+      },
+      {
+        "floor": "F4",
+        "use": "Carrot"
+      },
+      {
+        "floor": "F5",
+        "use": "Nether Wart"
+      },
+      {
+        "floor": "F6",
+        "use": "Melon / Pumpkin / Sugarcane"
+      },
+      {
+        "floor": "F7",
+        "use": "Lounge"
+      },
+      {
+        "floor": "F8",
+        "use": "Tree"
+      },
+      {
+        "floor": "F9",
+        "use": "Rancher."
+      }
+    ],
+    "lastUpdated": "25 June 2026",
+    "agreement": true
+  },
+  {
+    "id": "mihu-rentals",
+    "name": "Mihu Rentals",
+    "kind": "Player warp",
+    "description": "I lend and rent useful items at Mihu Rentals.",
+    "command": "/pw mihu-rentals",
+    "rules": [
+      "Any tool you took from the Player Warp, must be returned. Don't log off with the items. — Unless you have serious reasons for keeping it.",
+      "Being a discord member of this server is a must, in order to keep track of who is trusted. — Anyone from this server can promote it to their friends, and may get a reward.",
+      "Any suggestions are welcome. — For items / design, make them in the plans-suggestions channel.",
+      "Any donations are welcome, you will be placed on a wall of fame.",
+      "You will need at least Samurai rank to be verified. — Mostly because I don't want this rentals to be griefed.",
+      "When renting/borrowing an item you must put your head in the barrel. — Do /hdb search (user) to get yourself your head.",
+      "Don't take more than 1 infinite block at a time. — You may bypass this only if you are on the wall of fame from pw mihu-farm from floor 9, with a maximum of 3 blocks.",
+      "The use of infinite blocks is for personal interests, for a fee of 10,000 / month, bought as a buy-item transaction at pw mihu-rentals. — The fee is because the blocks obtained from infinites can be sold further.",
+      "Getting access to pw mihu-rentals is very restricted, since it uses rare items. — You must be Samurai+ and a friend of Mihaitzuuu.",
+      "Cancelling an active subscription is allowed. — Refund is 333 for each unused day; contact PW Staffs or Mihaitzuuu in general.",
+      "Copying my builds/property in any way will get you reported to BlossomCraft staff. — Discord server's template/rules are included.",
+      "The rules can be updated anytime; check and read them."
+    ],
+    "items": [],
+    "categories": [
+      {
+        "name": "Logs / Planks / Leaves / Wood",
+        "items": [
+          {
+            "name": "Magical Block of Oak Planks",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Spruce Planks",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Birch Planks",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Jungle Planks",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Acacia Planks",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Cherry Planks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Bamboo Planks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Dark Oak Planks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Mangrove Planks",
+            "owned": true
+          },
+          {
+            "name": "PLANK CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Oak Leaves",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Birch Leaves",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Spruce Leaves",
+            "owned": true
+          },
+          {
+            "name": "Infinite Azalea Leaves",
+            "owned": true
+          },
+          {
+            "name": "Infinite Flowering Azalea Leaves",
+            "owned": false
+          },
+          {
+            "name": "Infinite Cherry Leaves",
+            "owned": false
+          },
+          {
+            "name": "VERDANT CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Jungle Log",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Cherry Log",
+            "owned": true
+          },
+          {
+            "name": "Magical Warped Stem",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Crimson Stem",
+            "owned": true
+          },
+          {
+            "name": "LOG CYCLER",
+            "owned": true
+          },
+          {
+            "name": "WOOD CYCLER",
+            "owned": true
+          }
+        ]
+      },
+      {
+        "name": "Overworld",
+        "items": [
+          {
+            "name": "Magical Block of Cobble",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Mossy Cobblestone",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Stone",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Stone Bricks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Mossy Stone Bricks",
+            "owned": true
+          },
+          {
+            "name": "TERRA CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Deepslate",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Deep Slate Bricks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Tuff",
+            "owned": true
+          },
+          {
+            "name": "SMOOTH CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Calcite",
+            "owned": true
+          },
+          {
+            "name": "Infinite Bricks",
+            "owned": false
+          },
+          {
+            "name": "Infinite Packed Mud",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Grass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Moss Block",
+            "owned": false
+          },
+          {
+            "name": "GAIA CYCLER",
+            "owned": true
+          },
+          {
+            "name": "MUSHROOM CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Prismarine",
+            "owned": true
+          },
+          {
+            "name": "Infinite Dark Prismarine",
+            "owned": true
+          },
+          {
+            "name": "PRISMARINE CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Sponge",
+            "owned": false
+          },
+          {
+            "name": "Magical Block of Sand",
+            "owned": true
+          },
+          {
+            "name": "Infinite Sandstone",
+            "owned": true
+          },
+          {
+            "name": "SANDSTONE CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Chiseled Quartz",
+            "owned": true
+          },
+          {
+            "name": "Infinite Quartz Pillar",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Quartz",
+            "owned": true
+          },
+          {
+            "name": "Infinite Basalt",
+            "owned": true
+          },
+          {
+            "name": "Nylium Cycler",
+            "owned": true
+          },
+          {
+            "name": "Infinite Obsidian",
+            "owned": false
+          },
+          {
+            "name": "Infinite Blackstone",
+            "owned": true
+          },
+          {
+            "name": "Infinite Polished Blackstone",
+            "owned": true
+          },
+          {
+            "name": "BLACKSTONE CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Nether Bricks",
+            "owned": true
+          },
+          {
+            "name": "Infinite Red Nether Bricks",
+            "owned": true
+          },
+          {
+            "name": "Magical Endstone Bricks",
+            "owned": true
+          },
+          {
+            "name": "Magical Purpur Block",
+            "owned": true
+          },
+          {
+            "name": "Magical Block of Ice",
+            "owned": true
+          },
+          {
+            "name": "Infinite Blue Ice",
+            "owned": false
+          },
+          {
+            "name": "Infinite Packed Ice",
+            "owned": false
+          },
+          {
+            "name": "Magical Block of Snow",
+            "owned": false
+          },
+          {
+            "name": "Infinite Honeycomb",
+            "owned": true
+          },
+          {
+            "name": "Infinite Honey Block",
+            "owned": false
+          },
+          {
+            "name": "Infinite Bone Block",
+            "owned": false
+          }
+        ]
+      },
+      {
+        "name": "Redstone / Utility / Misc",
+        "items": [
+          {
+            "name": "REDSTONE CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Piston",
+            "owned": true
+          },
+          {
+            "name": "Infinite Sticky Piston",
+            "owned": true
+          },
+          {
+            "name": "Infinite Sculk Sensor",
+            "owned": true
+          },
+          {
+            "name": "Infinite Barrels",
+            "owned": true
+          },
+          {
+            "name": "Infinite Chests",
+            "owned": true
+          },
+          {
+            "name": "RAIL CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Cobweb",
+            "owned": false
+          },
+          {
+            "name": "Oxidation Wand",
+            "owned": false
+          },
+          {
+            "name": "Lava Drainer",
+            "owned": false
+          },
+          {
+            "name": "Hydro-Ignis Core",
+            "owned": true
+          },
+          {
+            "name": "Water Drainer",
+            "owned": false
+          },
+          {
+            "name": "Infinite Name Tag",
+            "owned": false
+          },
+          {
+            "name": "Nautilus Label",
+            "owned": true
+          },
+          {
+            "name": "Infinite Jack O Lantern",
+            "owned": true
+          },
+          {
+            "name": "CANDLE CYCLER",
+            "owned": false
+          },
+          {
+            "name": "Magical Block of Glowstone",
+            "owned": true
+          },
+          {
+            "name": "LANTERN CYCLER",
+            "owned": true
+          },
+          {
+            "name": "FROGLIGHT CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Shroomlight",
+            "owned": true
+          },
+          {
+            "name": "Infinite Sea Lantern",
+            "owned": true
+          }
+        ]
+      },
+      {
+        "name": "Concrete",
+        "items": [
+          {
+            "name": "Infinite White Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Gray Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Gray Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Black Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Brown Concrete",
+            "owned": true
+          },
+          {
+            "name": "Infinite Red Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Orange Concrete",
+            "owned": true
+          },
+          {
+            "name": "Infinite Yellow Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Lime Green Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Green Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Cyan Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Blue Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Blue Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Purple Concrete",
+            "owned": true
+          },
+          {
+            "name": "Infinite Magenta Concrete",
+            "owned": false
+          },
+          {
+            "name": "Infinite Pink Concrete",
+            "owned": true
+          },
+          {
+            "name": "POWDERED CYCLER",
+            "owned": true
+          }
+        ]
+      },
+      {
+        "name": "Paint",
+        "items": [
+          {
+            "name": "Infinite White Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Gray Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Gray Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Black Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Brown Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Red Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Orange Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Yellow Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Lime Green Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Green Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Cyan Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Blue Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Blue Paint",
+            "owned": false
+          },
+          {
+            "name": "Infinite Purple Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Magenta Paint",
+            "owned": true
+          },
+          {
+            "name": "Infinite Pink Paint",
+            "owned": false
+          }
+        ]
+      },
+      {
+        "name": "Glass",
+        "items": [
+          {
+            "name": "Infinite White Glass",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Gray Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Gray Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Black Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Brown Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Red Glass",
+            "owned": false
+          },
+          {
+            "name": "Infinite Orange Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Yellow Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Lime Green Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Green Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Cyan Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Light Blue Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Blue Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Purple Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Magenta Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Pink Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Glass",
+            "owned": true
+          },
+          {
+            "name": "Infinite Tinted Glass",
+            "owned": false
+          }
+        ]
+      },
+      {
+        "name": "Terracotta",
+        "items": [
+          {
+            "name": "Infinite White Terracotta",
+            "owned": true
+          },
+          {
+            "name": "Infinite Light Gray Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Gray Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Black Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Brown Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Red Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Orange Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Yellow Terracotta",
+            "owned": true
+          },
+          {
+            "name": "Infinite Lime Green Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Green Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Cyan Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Blue Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Blue Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Purple Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Magenta Terracotta",
+            "owned": false
+          },
+          {
+            "name": "Infinite Pink Terracotta",
+            "owned": false
+          },
+          {
+            "name": "GLAZED CYCLER",
+            "owned": true
+          }
+        ]
+      },
+      {
+        "name": "Wool",
+        "items": [
+          {
+            "name": "Infinite White Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Gray Wool",
+            "owned": true
+          },
+          {
+            "name": "Infinite Gray Wool",
+            "owned": true
+          },
+          {
+            "name": "Infinite Black Wool",
+            "owned": true
+          },
+          {
+            "name": "Infinite Brown Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Red Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Orange Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Yellow Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Lime Green Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Green Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Cyan Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Light Blue Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Blue Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Purple Wool",
+            "owned": true
+          },
+          {
+            "name": "Infinite Magenta Wool",
+            "owned": false
+          },
+          {
+            "name": "Infinite Pink Wool",
+            "owned": false
+          },
+          {
+            "name": "CARPER CYCLER",
+            "owned": true
+          },
+          {
+            "name": "Infinite Coral Block (CYCLER)",
+            "owned": true
+          }
+        ]
+      }
+    ],
+    "summary": "Snapshot: missing 79/118 infinite, 15/27 magical, 1/21 cyclers.",
+    "lastUpdated": "25 June 2026",
+    "agreement": true
+  },
+  {
+    "id": "workers-guild",
+    "name": "Workers Guild",
+    "kind": "Guild",
+    "description": "I bring builders, redstoners, and map artists together in Workers Guild.",
+    "command": null,
+    "rules": [
+      "Be nice and respectful to other members. — This is a community for collaboration, not competition.",
+      "No NSFW content. — Keep in mind that there may be underage people.",
+      "Don't break any BlossomCraft rules. — Follow the server's code of conduct and guidelines.",
+      "No stealing from client's base(s). — This is a guild for workers, not thieves.",
+      "If unsure of the price ask me or any other guild member for help. — We can help you with pricing and negotiations.",
+      "Any suggestions are welcome. — For guild activities / design, make them on discord.",
+      "If you lend an item from other guild members make sure to return it before logging off. — This helps maintain trust and cooperation within the guild.",
+      "Have fun and be creative."
+    ],
+    "items": []
+  },
+  {
+    "id": "dungeon",
+    "name": "Dungeon",
+    "kind": "Player warp",
+    "description": "I provide dungeon gear and preparation at this warp.",
+    "command": "/pw dungeon",
+    "rules": [
+      "Any tool you took from the Player Warp must be returned. Don't log off with the items. Unless you have serious reasons for keeping it.",
+      "Being a Discord member of this server is not a must. Anyone from the server can promote it to friends and may get a reward.",
+      "Any suggestions are welcome. For farms/design, use the plans-suggestions channel.",
+      "Any donations are welcome; you will be placed on a wall of fame.",
+      "You need at least Shogun rank to be verified, mainly to prevent griefing.",
+      "When borrowing an item, put your head in the barrel. Use /hdb search (user) to get it.",
+      "Renting the gear is 20,000 per run, paid before the run, with no refund.",
+      "Losing items in the dungeon by dropping/rearranging them results in a warp ban plus item and 10% of item value. Don't move items in your inventory after entering.",
+      "Copying builds/property gets reported to BlossomCraft staff. Discord template/rules included. Rules may change at any time; check them."
+    ],
+    "items": [
+      {
+        "name": "Blossom Crown",
+        "owned": true
+      },
+      {
+        "name": "Legion Chestplate",
+        "owned": false
+      },
+      {
+        "name": "Odyssey Leggings",
+        "owned": false
+      },
+      {
+        "name": "Prismatic Evo",
+        "owned": false
+      },
+      {
+        "name": "Eternal Aurorae",
+        "owned": false
+      },
+      {
+        "name": "Ice Cream",
+        "owned": true
+      },
+      {
+        "name": "ShadowFlame",
+        "owned": false
+      },
+      {
+        "name": "Legion Spear",
+        "owned": false
+      },
+      {
+        "name": "Zeus Lightning",
+        "owned": false
+      },
+      {
+        "name": "Tiki Blade",
+        "owned": true
+      },
+      {
+        "name": "Elemental Blade - Water",
+        "owned": false
+      },
+      {
+        "name": "Water Stone",
+        "owned": false
+      },
+      {
+        "name": "Fire Stone",
+        "owned": true
+      },
+      {
+        "name": "Gravity Stone",
+        "owned": true
+      },
+      {
+        "name": "Tekkies Toothpaste",
+        "owned": true
+      }
+    ],
+    "lastUpdated": "25 June 2026",
+    "agreement": true
+  }
+]
